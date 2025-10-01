@@ -7,7 +7,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **angemeldeter Nutzer** möchte ich **alle Kundenprojekte über die Weboberfläche abrufen können**, damit **ich einen Überblick über alle vorhandenen Projekte erhalte**.
+Als **angemeldeter Nutzer** möchte ich **alle Kundenprojekte über die Weboberfläche abrufen können**, damit **ich einen Überblick über alle vorhandenen Projekte erhalte**, weil Nutzer so jederzeit den aktuellen Stand der Projekte einsehen und fundierte Entscheidungen treffen können.
 
 ---
 
@@ -27,7 +27,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **angemeldeter Nutzer** möchte ich **neue Kundenprojekte über die Weboberfläche anlegen können**, damit **ich neue Projekte in der Datenbank erfassen kann**.
+Als **angemeldeter Nutzer** möchte ich **neue Kundenprojekte über die Weboberfläche anlegen können**, damit **ich neue Projekte in der Datenbank erfassen kann**, damit neue Kundenprojekte direkt und effizient im System erfasst und verwaltet werden können.
 
 ---
 
@@ -47,7 +47,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **angemeldeter Nutzer** möchte ich **bestehende Kundenprojekte über die Weboberfläche bearbeiten können**, damit **ich Projektdaten aktualisieren kann**.
+Als **angemeldeter Nutzer** möchte ich **bestehende Kundenprojekte über die Weboberfläche bearbeiten können**, damit **ich Projektdaten aktualisieren kann**, weil sich Projektdaten im Laufe der Zeit ändern und eine flexible Anpassung notwendig ist.
 
 ---
 
@@ -67,7 +67,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **angemeldeter Nutzer** möchte ich **Kundenprojekte über die Weboberfläche löschen können**, damit **ich nicht mehr benötigte Projekte entfernen kann**.
+Als **angemeldeter Nutzer** möchte ich **Kundenprojekte über die Weboberfläche löschen können**, damit **ich nicht mehr benötigte Projekte entfernen kann**, damit die Datenbank aktuell bleibt und keine veralteten oder irrelevanten Projekte angezeigt werden.
 
 ---
 
@@ -87,7 +87,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **Nutzer der Weboberfläche** möchte ich **mich per JWT authentifizieren**, damit **nur berechtigte Nutzer Zugriff auf die Endpunkte haben**.
+Als **Nutzer der Weboberfläche** möchte ich **mich per JWT authentifizieren**, damit **nur berechtigte Nutzer Zugriff auf die Endpunkte haben**, weil die Sicherheit der Anwendung gewährleistet werden muss und sensible Daten geschützt werden sollen.
 
 ---
 
@@ -107,7 +107,7 @@ assignees: ""
 ---
 
 ## User Story
-Als **Admin oder Projektleiter** möchte ich **die Rechte für die Bearbeitung von Projektdaten einschränken können**, damit **nur berechtigte Nutzer bestimmte Aktionen ausführen dürfen**.
+Als **Admin oder Projektleiter** möchte ich **die Rechte für die Bearbeitung von Projektdaten einschränken können**, damit **nur berechtigte Nutzer bestimmte Aktionen ausführen dürfen**, damit die Integrität und Sicherheit der Projektdaten gewahrt bleibt und nur autorisierte Personen Änderungen vornehmen können.
 
 ---
 
@@ -117,4 +117,3 @@ Als **Admin oder Projektleiter** möchte ich **die Rechte für die Bearbeitung v
 - [ ] Kriterium 3: Die Umsetzung ist dokumentiert und getestet.
 
 ---
-
